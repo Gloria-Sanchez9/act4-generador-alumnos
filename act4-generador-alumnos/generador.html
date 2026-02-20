@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> <!-- aceptar caracteres-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Alumnos</title>
+    <link rel="stylesheet" href="./css/estilo.css">
+    <script src="./js/functions.js"></script>
+</head>
+<body>
+    <nav> 
+    <h2> Generador de Alumnos</h2>
+    <h4>Manejo de diferentes tipos de archivos</h4>
+    <h5> ACT 4. BASES DE DATOS</h5>
+    </nav><br>
+    Número de registros: <input type="number" id="registros" value="1" min="1" max="50000">
+    <input type="button" value="Registros 1" onclick="document.getElementById('registros').value=1;">
+    <input type="button" value="Registros 50000" onclick="document.getElementById('registros').value=50000;">
+    <br>Tipo de archivo <Select id="opcion">
+        <option value="1">SQL MySQL/MariaDB</option>
+        <option value="2">Postgresql</option>
+        <option value="3">CSV</option>
+        <option value="4">JSON</option>
+    </Select>
+    <input type="button" value="Generar" onclick="generar()">
+    <input type="button" value="Guardar" onclick="guardarArchivo()">
+    <br> <div class="contenedor"> 
+    <pre id="salida"></pre> <!-- darle formato al texto <p> es para texto simple -->
+    </div>
+</body>
+</html>
